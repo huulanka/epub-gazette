@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # ---- build ------------------------------------------------------------------
-FROM rust:1.99-slim-trixie AS build
+FROM rust:1.101-slim-trixie AS build
 WORKDIR /src
 
 # Cache dependencies separately from the application code.
